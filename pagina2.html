@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartelera de Funciones</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+
+        .pelicula-container {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+            padding: 20px;
+            width: 80%;
+            max-width: 800px;
+        }
+
+        .horarios {
+            font-weight: bold;
+            color: #e67e22;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #3498db;
+            color: white;
+            width: 30%;
+        }
+
+        .nav-buttons {
+            margin-top: 20px;
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+            color: white;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-inicio { background-color: #2ecc71; }
+        .btn-inicio:hover { background-color: #27ae60; }
+
+        .btn-creadores { background-color: #9b59b6; }
+        .btn-creadores:hover { background-color: #8e44ad; }
+    </style>
+</head>
+<body>
+
+    <h1>Cartelera de Cine</h1>
+
+    <div class="pelicula-container">
+        <h2>Somos los MILLER</h2>
+        <p class="horarios">Horas de la función: 16:00 | 19:00 | 22:00</p>
+        
+        <table>
+            <tr>
+                <th>Descripción</th>
+                <td>Un traficante de marihuana de poca monta se ve obligado a convertirse en un gran contrabandista de drogas para pagar una deuda. Para lograrlo, crea un plan infalible: contrata a una stripper cínica, a una adolescente rebelde y a un vecino ingenuo para formar una familia falsa, "los Miller", y cruzar la frontera en una caravana durante el fin de semana del 4 de julio.</td>
+                <th>         <video width="360" controls>
+            <source src="miller.mp4" type="video/mp4">
+        </video></th>
+            </tr>
+        </table>
+    </div>
+
+    <div class="pelicula-container">
+        <h2>Sherk</h2>
+        <p class="horarios">Horas de la función: 15:30 | 18:30 | 21:30</p>
+        
+        <table>
+            <tr>
+                <th>Descripción</th>
+                <td>Un ogro huraño y solitario ve su preciada paz interrumpida cuando su pantano es invadido por personajes de cuentos de hadas desterrados por el malvado Lord Farquaad. Para recuperar su hogar, Shrek hace un pacto con el Lord: debe rescatar a la hermosa Princesa Fiona de una torre custodiada por una dragona, todo esto acompañado por un burro parlanchín que no deja de hablar.</td>
+                            <th>         <video width="360" controls>
+            <source src="sherk.mp4" type="video/mp4">
+        </video></th>
+            </tr>
+        </table>
+    </div>
+
+        <div class="pelicula-container">
+        <h2>Actividad paranormal</h2>
+        <p class="horarios">Horas de la función: 15:30 | 18:30 | 21:30</p>
+        
+        <table>
+            <tr>
+                <th>Descripción</th>
+                <td>Una joven pareja de clase media, Katie y Micah, se muda a una casa de apariencia normal en los suburbios. Sin embargo, pronto empiezan a ser perturbados por una presencia que parece ser más activa durante la noche. Con la esperanza de capturar evidencia de lo que está sucediendo, instalan cámaras de video por toda la casa, sin imaginar que lo que registrarán cambiará sus vidas para siempre.</td>
+                            <th>         <video width="360" controls>
+            <source src="para.mp4" type="video/mp4">
+        </video></th>
+            </tr>
+        </table>
+    </div>
+
+    <div class="nav-buttons">
+        <a href="index.html" class="btn btn-inicio">Inicio</a>
+        <a href="creadores.html" class="btn btn-creadores">Creadores</a>
+    </div>
+
+</body>
+</html>
